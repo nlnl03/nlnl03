@@ -1,6 +1,6 @@
 # Hi, I'm Noam Lavi 👋
 
-**Frontend & Full-Stack Software Engineer** · Final-year B.Sc. Computer Science student at Ruppin Academic Center · Hadera, Israel
+**Frontend & Full-Stack Software Engineer** · Final-year B.Sc. Computer Science student at Ruppin Academic Center.
 
 - 💼 2.5 years as a Frontend & Full-Stack developer in the IDF (C4I Corps), building web applications for operational units and mentoring junior developers
 - 🛠️ Vue.js · React · Next.js · Node.js · Express · C# / .NET Core · SQL Server · MongoDB · Firebase
