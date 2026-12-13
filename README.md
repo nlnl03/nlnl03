@@ -31,7 +31,7 @@ Web applications I built during my military service.
 | [java-tar3](https://github.com/nlnl03/java-tar3) | Multi-threaded TCP server with state-machine protocols | Java, Sockets |
 | [java-tar4](https://github.com/nlnl03/java-tar4) | Inventory server with a Swing client + Java 2D animation | Java, Swing, Java 2D |
 | [Message Management System](https://github.com/nlnl03/nlnl03-HW1_213705395NoamLavi_318173978NadavMeir) | OOP console app for email, SMS and board messages | Java |
-| [MyFirstProject](https://github.com/nlnl03/MyFirstProject) | First Java course project | Java |
+| [java-tar1](https://github.com/nlnl03/MyFirstProject) | First Java course project | Java |
 
 ## 🧪 Practice & Prototypes
 
