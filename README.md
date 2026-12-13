@@ -25,7 +25,7 @@ Web applications I built during my military service.
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| [Atlas – finalProj-fullStack](https://github.com/nlnl03/finalProj-fullStack) | Final project: travel platform with a 3D globe, AI trip planner (Gemini), geography games and a realtime community feed | ASP.NET Core, SQL Server, Firebase, JavaScript |
+| [travel platform](https://github.com/nlnl03/finalProj-fullStack) | Final project: travel platform with a 3D globe, AI trip planner (Gemini), geography games and a realtime community feed | ASP.NET Core, SQL Server, Firebase, JavaScript |
 | [geo-cue](https://github.com/nlnl03/geo-cue) | Full-stack app with secure cookie-based JWT authentication (in progress) | React, Tailwind, Express, MongoDB |
 | [finalProj](https://github.com/nlnl03/finalProj) | YUMMI's Cafe: client-side ordering app with a member card and consumption charts | JavaScript, Chart.js |
 | [java-tar3](https://github.com/nlnl03/java-tar3) | Multi-threaded TCP server with state-machine protocols | Java, Sockets |
